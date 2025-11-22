@@ -56,51 +56,26 @@
 //     )
 // }
 
-
 import React from "react";
 import { Link } from "react-router-dom";
-import "./header.css";
+import "./Header.css";
 
 import homeBtn from "../../images/newassets/homeBtn.png";
-import searchBtn from "../../images/newassets/aboutBtn.png";
+import searchBtn from "../../images/newassets/searchBtn.png";
 import glossary from "../../images/newassets/glossaryBtn.png";
 import faqs from "../../images/newassets/faqsBtn.png";
 import about from "../../images/newassets/aboutBtn.png";
 
-import yentra from "../../images/newassets/yentra.png";
-import puta from "../../images/newassets/puta.png";
-import musha from "../../images/newassets/musha.png";
-import koshthi from "../../images/newassets/koshthi.png";
-import drugs from "../../images/newassets/drugs.png";
-
 export default function Header() {
   return (
-    <div className="fullscreen-bg">
-      
-      {/* 🔹 Top Navigation Buttons */}
-      <nav>
-        <ul>
-          <li><Link to="/home"><img src={homeBtn} alt="home" /></Link></li>
-          <li><Link to="/search"><img src={searchBtn} alt="search" /></Link></li>
-          <li><Link to="/glossary"><img src={glossary} alt="glossary" /></Link></li>
-          <li><Link to="/faqs"><img src={faqs} alt="faqs" /></Link></li>
-          <li><Link to="/about"><img src={about} alt="about" /></Link></li>
-        </ul>
-      </nav>
-
-      {/* 🔹 Center Icons */}
-      <div className="icons-container">
-        <ul>
-          <li><Link to="/yantra"><img src={yentra} alt="yantra" /></Link></li>
-          <li><Link to="/puta"><img src={puta} alt="puta" /></Link></li>
-          <li><Link to="/musha"><img src={musha} alt="musha" /></Link></li>
-          <li><Link to="/koshthi"><img src={koshthi} alt="koshthi" /></Link></li>
-          <li><Link to="/drugs"><img src={drugs} alt="drugs" /></Link></li>
-        </ul>
-      </div>
-
-    </div>
+    <nav className="header-nav">
+      <ul>
+        <li><Link to="/home"><img src={homeBtn} alt="home" /></Link></li>
+        <li><Link to="/search"><img src={searchBtn} alt="search" /></Link></li>
+        <li><Link to="/glossary"><img src={glossary} alt="glossary" /></Link></li>
+        <li><Link to="/faqs"><img src={faqs} alt="faqs" /></Link></li>
+        <li><Link to="/about"><img src={about} alt="about" /></Link></li>
+      </ul>
+    </nav>
   );
 }
-
-

@@ -1,0 +1,19 @@
+    .icons-container {
+  margin-top: 220px;     /* space below header */
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.icons-container ul {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  padding: 0;
+  margin-top: 10%;
+}
+
+.icons-container ul li img {
+  width: 150px;
+  cursor: pointer;
+}
