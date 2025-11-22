@@ -13,43 +13,51 @@ import { Faq } from "./components/faq/Faq";
 import { ErrorComponent } from "./components/error/ErrorComponent";
 import { GlobalStyles } from "@mui/material";
 import brhltnFont from './fonts/brhltn.ttf';
-import { Landing } from "./components/main/Landing";
-import { Introduction } from "./components/introduction/Introduction";
+import Landing from './components/main/Landing'
 
  
+// function App() {
+
+//   return (
+//     <div className="App">
+//       <Router>
+//         <div className="sticky-top">
+//           <DisplayCards />
+//         </div>
+//         <Routes>
+//           <Route index element={<></>} />
+//           <Route path="/error" element={<ErrorComponent />} />
+//           <Route path="/about" element={<About />} />
+//           <Route path="/information" element={<Information />} />
+//           <Route path="/photograph" element={<Photograph />} />
+//           <Route path="/modern_information" element={<ModernInformation />} />
+//           <Route path="/identification" element={<Identification />} />
+//           <Route path="/toxicity" element={<Toxicity />} />
+//           <Route path="/glossary" element={<Glossary />} />
+//           <Route path="/search" element={<Search />} />
+//           <Route path="/faq" element={<Faq />} />
+//         </Routes>
+//       </Router>
+//     </div>
+//   );
+// }
+
+// export default App;
+
 function App() {
+  const location = useLocation();
+
+  // Check if the current route is not /error
+  const isNotErrorRoute = location.pathname !== '/error';
 
   return (
-    <div className="App">
-      <Router>
-        <div className="sticky-top">
-          {/* <DisplayCards /> */}
-        
-        </div>
-        <Routes>
-         <Route path="/" element={<Landing />} />
-          <Route path="/introduction" element={<Introduction />}/>
-        </Routes>
-        {/* <Routes>
-          <Route index element={<></>} />
-          <Route path="/error" element={<ErrorComponent />} />
-          <Route path="/about" element={<About />} />
-          <Route path="/information" element={<Information />} />
-          <Route path="/photograph" element={<Photograph />} />
-          <Route path="/modern_information" element={<ModernInformation />} />
-          <Route path="/identification" element={<Identification />} />
-          <Route path="/toxicity" element={<Toxicity />} />
-          <Route path="/glossary" element={<Glossary />} />
-          <Route path="/search" element={<Search />} />
-          <Route path="/faq" element={<Faq />} />
-        </Routes> */}
-      </Router>
+    <div>
+      <Landing />
+      {/* <DisplayCards />
+      <Identification /> */}
     </div>
   );
 }
-
-export default App;
-
 // function App() {
 //   const location = useLocation();
 
@@ -100,17 +108,17 @@ export default App;
 //   );
 // }
 
-// function MainApp() {
-//   return (
-//     <Router>
-//       <Routes>
-//         <Route
-//           path="/*"
-//           element={<App />}
-//         />
-//       </Routes>
-//     </Router>
-//   );
-// }
+function MainApp() {
+  return (
+    <Router>
+      <Routes>
+        <Route
+          path="/*"
+          element={<App />}
+        />
+      </Routes>
+    </Router>
+  );
+}
 
-// export default MainApp;
+export default MainApp;

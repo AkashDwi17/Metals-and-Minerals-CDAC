@@ -1,15 +1,80 @@
-
-.hero-image {
+.Landing {
+    overflow-x: hidden;
+    position: relative;
     width: 100%;
     height: 100vh;
-    /* background-size: cover; */
-    background-repeat: unset;
-    /* background-position: center; */
-    /* background-attachment: fixed; */
+    background-image: url('../../images/assets/LandingBackgound.jpg')
 }
 
-img{
-    margin-top: 25%;
-    margin-left: 40%;
-/* box-shadow: 0 0 20px rgba(0, 150, 255, 0.8); */
+.Landing-nav {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.Landing-nav img {
+    width: 200px;
+    height: auto;
+    margin-right: 30px;
+    display: block;
+}
+
+.Landing-body {
+    width: 100%;
+    position: absolute;
+    top: 22%;
+    justify-content: center;
+    align-items: center;
+}
+
+.Landing-body-mineral-1{
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    gap: 25px; 
+}
+.Landing-body-mineral-2{
+    display: flex;
+    margin-top: 20px;
+    margin-left: 10%;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+.Landing-body-mineral-3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bottom-row{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.left-mineral{
+    width: 900px;
+}
+
+.enter-wrapper {
+    position: absolute;
+    bottom: 150px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.enter-btn {
+    width: 180px;
+    cursor: pointer;
+}
+.right-mineral{
+    width: 650px;
 }
