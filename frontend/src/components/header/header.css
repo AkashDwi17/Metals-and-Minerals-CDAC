@@ -1,0 +1,54 @@
+
+.fullscreen-bg {
+  background-image: url("../../images/newassets/headerImg.jpg"); /* your actual image file */
+  background-size: 100% auto;  /* EXACT FIT like screenshot */
+  background-repeat: no-repeat;
+  background-position: top center;
+  min-height: 100vh;
+}
+
+nav ul {
+  list-style: none;        /* remove bullets */
+  margin: 0;
+  padding: 20px;           /* adjust spacing */
+  display: flex;           /* horizontal layout */
+  gap: 20px;               /* space between icons */
+  align-items: center;
+  margin-left: 48%;
+}
+
+nav ul li {
+  cursor: pointer;
+  
+}
+
+nav ul li img {
+  width: 120px;             
+  height: 50px;
+  margin-top: 85%;
+  
+}
+
+.icons-container {
+  width: 100%;
+  min-height: calc(100vh - 200px); 
+  display: flex;
+  justify-content: center;        
+  align-items: center;            
+  background: transparent;
+  padding-top: 20px;
+}
+
+.icons-container ul {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+}
+
+.icons-container ul li img {
+  width: 140px;
+  cursor: pointer;
+}
+
