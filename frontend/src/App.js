@@ -1,35 +1,37 @@
-import { DisplayCards } from "./components/card/DisplayCards";
-import { BrowserRouter as Router, Routes, Route, useLocation, Navigate } from "react-router-dom";
-import { About } from "./components/about/About";
-import { Information } from "./components/information/Information";
-import { Photograph } from "./components/photograph/Photograph";
-import { ModernInformation } from "./components/modern_information/ModernInformation";
-import { Identification } from "./components/identification/Identification";
-import './App.css';
-import { Toxicity } from "./components/toxicity/Toxicity";
-import { Glossary } from "./components/glossary/Glossary";
-import { Search } from "./components/search/Search";
-import { Faq } from "./components/faq/Faq";
-import { ErrorComponent } from "./components/error/ErrorComponent";
-import { GlobalStyles } from "@mui/material";
-import brhltnFont from './fonts/brhltn.ttf';
-import { Landing } from "./components/main/Landing";
-import { Introduction } from "./components/introduction/Introduction";
+// import { DisplayCards } from "./components/card/DisplayCards";
+// import { BrowserRouter as Router, Routes, Route, useLocation, Navigate } from "react-router-dom";
+// import { About } from "./components/about/About";
+// import { Information } from "./components/information/Information";
+// import { Photograph } from "./components/photograph/Photograph";
+// import { ModernInformation } from "./components/modern_information/ModernInformation";
+// import { Identification } from "./components/identification/Identification";
+// import './App.css';
+// import { Toxicity } from "./components/toxicity/Toxicity";
+// import { Glossary } from "./components/glossary/Glossary";
+// import { Search } from "./components/search/Search";
+// import { Faq } from "./components/faq/Faq";
+// import { ErrorComponent } from "./components/error/ErrorComponent";
+// import { GlobalStyles } from "@mui/material";
+// import brhltnFont from './fonts/brhltn.ttf';
+// import { Landing } from "./components/main/Landing";
+// import { Introduction } from "./components/introduction/Introduction";
+import Home from "./components/home/Home";
 
  
 function App() {
 
   return (
     <div className="App">
-      <Router>
+      {/* <Router> */}
         <div className="sticky-top">
+          <Home />
           {/* <DisplayCards /> */}
         
         </div>
-        <Routes>
+        {/* <Routes>
          <Route path="/" element={<Landing />} />
           <Route path="/introduction" element={<Introduction />}/>
-        </Routes>
+        </Routes> */}
         {/* <Routes>
           <Route index element={<></>} />
           <Route path="/error" element={<ErrorComponent />} />
@@ -43,7 +45,7 @@ function App() {
           <Route path="/search" element={<Search />} />
           <Route path="/faq" element={<Faq />} />
         </Routes> */}
-      </Router>
+      {/* </Router> */}
     </div>
   );
 }
