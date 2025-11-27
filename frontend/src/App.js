@@ -9,7 +9,7 @@ import './App.css';
 import { Toxicity } from "./components/toxicity/Toxicity";
 import { Glossary } from "./components/glossary/Glossary";
 import { Search } from "./components/search/Search";
-import { Faq } from "./components/faq/Faq";
+import { Faqs } from "./components/faq/Faqs";
 import { ErrorComponent } from "./components/error/ErrorComponent";
 import { GlobalStyles } from "@mui/material";
 import brhltnFont from './fonts/brhltn.ttf';
@@ -23,14 +23,14 @@ function App() {
     <div className="App">
       <Router>
         <div className="sticky-top">
-          {/* <DisplayCards /> */}
+          <DisplayCards />
         
         </div>
-        <Routes>
+        {/* <Routes>
          <Route path="/" element={<Landing />} />
           <Route path="/introduction" element={<Introduction />}/>
-        </Routes>
-        {/* <Routes>
+        </Routes> */}
+        <Routes>
           <Route index element={<></>} />
           <Route path="/error" element={<ErrorComponent />} />
           <Route path="/about" element={<About />} />
@@ -41,8 +41,8 @@ function App() {
           <Route path="/toxicity" element={<Toxicity />} />
           <Route path="/glossary" element={<Glossary />} />
           <Route path="/search" element={<Search />} />
-          <Route path="/faq" element={<Faq />} />
-        </Routes> */}
+          <Route path="/faq" element={<Faqs />} />
+        </Routes>
       </Router>
     </div>
   );

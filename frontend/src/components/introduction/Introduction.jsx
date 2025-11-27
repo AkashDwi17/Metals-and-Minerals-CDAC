@@ -9,7 +9,7 @@ export const Introduction = () => {
       style={{ backgroundImage: `url(${IntroPage})` }}
     >
       <button className="intro-enter" action="">
-        <img src={EnterButton} alt="enterbutton" />
+        <img src={EnterButton} alt="enterbutton" width={100} height={100}/>
       </button>
     </div>
   );
